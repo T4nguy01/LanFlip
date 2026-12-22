@@ -2,7 +2,7 @@
 
 LanFlip est un outil pour Windows. Il lit et règle la configuration réseau, teste la latence et diagnostique les ports.
 
-**Version 0.1.0 (bêta).** L'application n'a pas encore été vérifiée sur un vrai Windows. Signalez tout problème.
+**Version 0.2.0 (bêta).** L'application n'a pas encore été vérifiée sur un vrai Windows. Signalez tout problème. La version 0.2.0 vérifie les mises à jour et s'installe après un clic. La version 0.1.0 n'a pas cette fonction : installez 0.2.0 une fois à la main.
 
 ## Ce que fait LanFlip
 
