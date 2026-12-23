@@ -8,8 +8,18 @@ LanFlip est un outil pour Windows. Il lit et règle la configuration réseau, te
 
 - **Configuration IP** : lit les interfaces, passe en DHCP ou en adresse fixe, avec sauvegarde et retour arrière.
 - **Tests ping** : plusieurs cibles à la fois, annulation, historique des tests.
-- **Diagnostic** : test de port, plusieurs ports d'un coup, résolution DNS.
+- **Diagnostic** : test de port, plusieurs ports d'un coup, résolution DNS, retour arrière vers la dernière configuration sauvegardée.
 - **Apparence et réglages** : thème clair ou sombre, taille de police, opacité, export et import des réglages.
+
+## Aperçu
+
+![Page Tests ping, thème clair](assets/tests-ping.png)
+
+![Page Configuration IP, thème sombre](assets/configuration-ip-sombre.png)
+
+![Page Diagnostic, thème clair](assets/diagnostic.png)
+
+Captures réalisées sous Linux avec des données d'exemple. Le rendu sous Windows peut différer.
 
 ## Installation
 
@@ -26,7 +36,7 @@ Modifier la configuration réseau comporte des risques. Gardez un accès de seco
 
 ## Données locales
 
-Les fichiers sont dans `%APPDATA%\NetConfig` :
+Les fichiers sont dans `%APPDATA%\NetConfig` (ancien nom du projet) :
 
 | Fichier | Contenu |
 |---|---|
